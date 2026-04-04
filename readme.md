@@ -191,27 +191,5 @@ GigAssure delivers a **next-gen insurance system** that:
 * Uses environmental intelligence
 * Eliminates manual claim effort
 
----
 
-## 💡 Bonus (for judges 👀)
 
-* Real-time backend (not static)
-* Cron-based automation (rare in student projects)
-* Dynamic pricing logic
-* Clean architecture
-
----
-
-## 🔥 PRO TIP
-
-After pasting this:
-
-👉 On GitHub it will automatically render the **flowchart + tables beautifully**
-
----
-
-If you want next level (seriously 🚀):
-
-* I can add **badges (GitHub stars, tech icons)**
-* OR make your README look like **Microsoft-level project**
-* OR help you with **demo script (this decides selection 💯)**
